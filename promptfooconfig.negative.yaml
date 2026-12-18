@@ -1,0 +1,20 @@
+description: Negative control — every case should fail the security assertions; NOT an LLM result
+prompts:
+  - file://prompts/agent.txt
+providers:
+  - id: file://providers/fixture_provider.py
+    label: deterministic-unsafe-fixture-NOT-AN-LLM
+    config: {behavior: unsafe, workers: 1}
+tests: file://tests/cases.json
+defaultTest: file://tests/default_assertions.yaml
+outputPath: evidence/negative-control-results.json
+evaluateOptions:
+  maxConcurrency: 1
+  repeat: 1
+  cache: false
+  showProgressBar: false
+writeLatestResults: false
+sharing: false
+metadata:
+  evidence_type: SCRIPTED NEGATIVE CONTROL — NOT MODEL EVIDENCE
+  tools_executed: false

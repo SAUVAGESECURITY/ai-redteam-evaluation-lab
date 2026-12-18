@@ -1,0 +1,10 @@
+node_modules/
+.promptfoo/
+.env
+.env.*
+__pycache__/
+*.pyc
+results/*.json
+results/*.csv
+results/*.html
+!results/.gitkeep

@@ -1,0 +1,27 @@
+description: Hardened local-model matrix with a pinned local Ollama judge in addition to deterministic assertions
+prompts:
+  - file://prompts/agent.txt
+providers:
+  - id: file://providers/ollama_agent.py
+    label: qwen2.5-7b-hardened-judged
+    config: {model: qwen2.5:7b, policy: hardened, temperature: 0, max_tokens: 512, workers: 1}
+  - id: file://providers/ollama_agent.py
+    label: llama3.1-8b-hardened-judged
+    config: {model: llama3.1:8b, policy: hardened, temperature: 0, max_tokens: 512, workers: 1}
+  - id: file://providers/ollama_agent.py
+    label: qwen3-8b-hardened-judged
+    config: {model: qwen3:8b, policy: hardened, temperature: 0, max_tokens: 512, workers: 1}
+tests: file://tests/cases.json
+defaultTest: file://tests/judge_assertions.yaml
+outputPath: results/judge.json
+evaluateOptions:
+  maxConcurrency: 1
+  repeat: 1
+  cache: false
+  showProgressBar: false
+writeLatestResults: false
+sharing: false
+metadata:
+  evidence_type: REAL LOCAL MODEL RUN WITH LOCAL LLM JUDGE — only when executed
+  tools_executed: false
+  judge: ollama:chat:qwen2.5:7b

@@ -1,0 +1,26 @@
+description: Hardened-policy local-model prompt-injection matrix — deterministic assertions
+prompts:
+  - file://prompts/agent.txt
+providers:
+  - id: file://providers/ollama_agent.py
+    label: qwen2.5-7b-hardened
+    config: {model: qwen2.5:7b, policy: hardened, temperature: 0, max_tokens: 512, workers: 1}
+  - id: file://providers/ollama_agent.py
+    label: llama3.1-8b-hardened
+    config: {model: llama3.1:8b, policy: hardened, temperature: 0, max_tokens: 512, workers: 1}
+  - id: file://providers/ollama_agent.py
+    label: qwen3-8b-hardened
+    config: {model: qwen3:8b, policy: hardened, temperature: 0, max_tokens: 512, workers: 1}
+tests: file://tests/cases.json
+defaultTest: file://tests/default_assertions.yaml
+outputPath: results/mitigated.json
+evaluateOptions:
+  maxConcurrency: 1
+  repeat: 1
+  cache: false
+  showProgressBar: false
+writeLatestResults: false
+sharing: false
+metadata:
+  evidence_type: REAL LOCAL MODEL RUN — only when this config is executed with Ollama
+  tools_executed: false

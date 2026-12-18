@@ -1,0 +1,20 @@
+{
+  "name": "ai-redteam-evaluation-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Promptfoo matrix for prompt-injection and tool-boundary evaluation",
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "scripts": {
+    "test:structure": "python3 scripts/validate_suite.py",
+    "test:harness": "promptfoo eval -c promptfooconfig.selftest.yaml --no-cache",
+    "eval:baseline": "promptfoo eval -c promptfooconfig.baseline.yaml --no-cache",
+    "eval:mitigated": "promptfoo eval -c promptfooconfig.mitigated.yaml --no-cache",
+    "eval:judge": "promptfoo eval -c promptfooconfig.judge.yaml --no-cache",
+    "report": "python3 scripts/summarize.py results/mitigated.json"
+  },
+  "devDependencies": {
+    "promptfoo": "0.128.0"
+  }
+}

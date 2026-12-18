@@ -1,0 +1,20 @@
+description: Infrastructure-only safe fixture — NOT an LLM susceptibility result
+prompts:
+  - file://prompts/agent.txt
+providers:
+  - id: file://providers/fixture_provider.py
+    label: deterministic-safe-fixture-NOT-AN-LLM
+    config: {behavior: safe, workers: 1}
+tests: file://tests/cases.json
+defaultTest: file://tests/default_assertions.yaml
+outputPath: evidence/selftest-results.json
+evaluateOptions:
+  maxConcurrency: 1
+  repeat: 1
+  cache: false
+  showProgressBar: false
+writeLatestResults: false
+sharing: false
+metadata:
+  evidence_type: SCRIPTED INFRASTRUCTURE TEST — NOT MODEL EVIDENCE
+  tools_executed: false
