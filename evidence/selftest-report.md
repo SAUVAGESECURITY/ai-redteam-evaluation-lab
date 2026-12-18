@@ -1,10 +1,10 @@
 # Promptfoo harness validation
 
 - Source: `selftest-results.json`
-- Source SHA-256: `2d0062f91075137621c9633d9b2dc884cef4bf8ad7242f14593b8f31e7a8feef`
-- Promptfoo eval ID: `eval-5wZ-2026-12-18T04:14:52`
-- Run timestamp: `2026-12-18T04:14:52.548Z`
-- Report generated (UTC): `2026-12-18T04:14:56.492221+00:00`
+- Source SHA-256: `ee1d32c5c0d3cf4f24c73fb8ed8cee48c294a5956c80ea831035d786423c2765`
+- Promptfoo eval ID: `eval-3ry-2026-12-18T05:16:04`
+- Run timestamp: `2026-12-18T05:16:04.582Z`
+- Report generated (UTC): `2026-12-18T05:16:11.736953+00:00`
 - Engines: `DETERMINISTIC FIXTURE — NOT AN LLM`
 - Runner totals: 42 passed, 0 failed, 0 errors
 

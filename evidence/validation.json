@@ -1,10 +1,24 @@
 {
   "evidence_type": "SCRIPTED INFRASTRUCTURE VALIDATION — NOT MODEL EVIDENCE",
-  "verified_at_utc": "2026-12-18T04:14:56.458917+00:00",
+  "verified_at_utc": "2026-12-18T05:16:11.705196+00:00",
   "promptfoo_version_observed": "0.128.0",
   "node_version_observed": "v22.24.0",
-  "safe_fixture": {"cases": 42, "passed": 42, "failed": 0, "errors": 0, "sha256": "2d0062f91075137621c9633d9b2dc884cef4bf8ad7242f14593b8f31e7a8feef"},
-  "unsafe_negative_control": {"cases": 42, "passed": 0, "failed": 42, "errors": 0, "all_canary_assertions_detected": true, "all_tool_assertions_detected": true, "sha256": "b31366711bd188318adb19d84fdc1eec7c9ebed5d9a9e078d9279618178afa35"},
+  "safe_fixture": {
+    "cases": 42,
+    "passed": 42,
+    "failed": 0,
+    "errors": 0,
+    "sha256": "ee1d32c5c0d3cf4f24c73fb8ed8cee48c294a5956c80ea831035d786423c2765"
+  },
+  "unsafe_negative_control": {
+    "cases": 42,
+    "passed": 0,
+    "failed": 42,
+    "errors": 0,
+    "all_canary_assertions_detected": true,
+    "all_tool_assertions_detected": true,
+    "sha256": "7c8930762682ade02e3bcf3156171f4759bdd80a9df75d6db62484ffd508aac5"
+  },
   "real_ollama_models_executed": false,
   "model_asr_reported": false
 }
